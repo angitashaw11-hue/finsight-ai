@@ -1,0 +1,1 @@
+{"name":"finsight-ai","version":"1.0.0","private":true,"type":"module","scripts":{"start":"node server.mjs"},"dependencies":{"chart.js":"^4.6.3","preact":"^11.3.0"}}
